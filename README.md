@@ -24,18 +24,18 @@ Developer by background, I now turn business use cases into Generative AI soluti
 | [**Aura-App**](https://github.com/jsauron/Aura-App) | iOS social app where friends give or take "aura" points with a reason: challenges, weekly leaderboard, activity feed, push notifications and a home-screen widget. | React Native · Expo · TypeScript · Vercel · Turso · WidgetKit |
 | [**CineMap**](https://github.com/jsauron/CineMap) | Interactive map of movies, with automatic import from TMDB. | Ruby on Rails · TMDB API |
 
-## 🕹️ Low-level & Graphics (42 School)
-
-[**doom**](https://github.com/jsauron/doom) (raycasting 3D game, C/SDL2, 100+ commits) · [**wolf3d**](https://github.com/jsauron/wolf3d) · [**FDF**](https://github.com/jsauron/FDF) (3D wireframe renderer) · [**Fractol**](https://github.com/jsauron/Fractol) · [**Roger-Skyline**](https://github.com/jsauron/Roger-Skyline) (sysadmin & network)
-
 ## 🛠️ Tech Stack (what I actually use)
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,ts,rails,ruby,react,swift,fastapi,postgres,supabase,docker,vercel,git&perline=12" alt="Tech stack icons"/>
+</p>
+
 
 - **Generative AI**: LLMs (Claude, OpenAI, Gemini), RAG, LLM fine-tuning, agents & tool calling, prompt engineering
 - **AI coding tools**: Claude Code, Codex
 - **Backend**: Ruby on Rails, FastAPI (Python), Node.js, PostgreSQL, Supabase
 - **Mobile & Front**: React Native / Expo, TypeScript, Swift, Stimulus / Turbo
 - **Deploy**: Docker, Kamal, Render, Vercel
-- **Low-level**: C, Shell
 - **Creative**: Photoshop, After Effects, Illustrator
 
 ## 🎓 Background & Certifications
@@ -43,9 +43,11 @@ Developer by background, I now turn business use cases into Generative AI soluti
 - 💻 Software developer → AI Solutions Engineer
 - 🏅 Claude Certified Developer — Foundation, Anthropic
 - 🏅 Claude Certified Associate — Foundation, Anthropic
-- 🎓 42 School
+- 🎓 42 School: C, algorithms, 3D raycasting engines ([doom](https://github.com/jsauron/doom), [wolf3d](https://github.com/jsauron/wolf3d))
 
-## 📊 Activity
+## 🔭 Currently
 
-![Stats](https://github-readme-stats.vercel.app/api?username=jsauron&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jsauron&layout=compact&hide_border=true)
+- 📱 Building **Nuance**, an on-device AI keyboard with Apple Foundation Models
+- 🤖 Shipping GenAI agents and RAG solutions for enterprise clients
+- 🏅 Preparing the Claude Certified Developer — Professional certification
+- 💬 Open to talk about GenAI products, agents and AI-assisted development
