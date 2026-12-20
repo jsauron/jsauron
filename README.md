@@ -21,7 +21,7 @@ Developer by background, I now turn business use cases into Generative AI soluti
 | [**feedai**](https://github.com/jsauron/feedai) | AI visual stylist for Instagram: analyzes your photos, scores them and generates a cohesive feed with automatic color grading, ready to export or publish. | React Native · Expo · FastAPI · OpenAI · Supabase |
 | [**move_on**](https://github.com/Romain-6793/move_on) | Helps people find the best French town to move to: 4-step search wizard, composite ranking of ~36,000 towns, interactive map, PDF export and an LLM chatbot with tool calling. [Live ↗](https://www.moveonfrance.me) | Ruby on Rails · PostgreSQL · RubyLLM · OpenAI · Mapbox |
 | [**urban_assist**](https://github.com/Romain-6793/urban_assist) | Conversational assistant over French real-estate open data (DVF + DHUP): prices, rents and trends for any town, in natural language. | Ruby on Rails · LLM · Open data |
-| [**Aura-App**](https://github.com/jsauron/Aura-App) | iOS social app where friends give or take "aura" points with a reason: challenges, weekly leaderboard, activity feed, push notifications and a home-screen widget. | React Native · Expo · TypeScript · Vercel · Turso · WidgetKit |
+| [**Aura-App**](https://github.com/jsauron/Aura-App) | iOS social app where friends give or take "aura" points with a reason: challenges, weekly leaderboard, activity feed, push notifications and a home-screen widget. Built with [Hassene Afif](https://github.com/hasseneafif). | React Native · Expo · TypeScript · Vercel · Turso · WidgetKit |
 | [**CineMap**](https://github.com/jsauron/CineMap) | Interactive map of movies, with automatic import from TMDB. | Ruby on Rails · TMDB API |
 
 ## 🛠️ Tech Stack (what I actually use)
