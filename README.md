@@ -51,3 +51,7 @@ Developer by background, I now turn business use cases into Generative AI soluti
 - 🤖 Shipping GenAI agents and RAG solutions for enterprise clients
 - 🏅 Preparing the Claude Certified Developer — Professional certification
 - 💬 Open to talk about GenAI products, agents and AI-assisted development
+
+---
+
+<p align="center"><i>Say what you mean. Ship what matters.</i></p>
