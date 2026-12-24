@@ -55,3 +55,5 @@ Developer by background, I now turn business use cases into Generative AI soluti
 ---
 
 <p align="center"><i>Say what you mean. Ship what matters.</i></p>
+
+<p align="center">Made with 🤍 by Jeanne Sauron</p>
