@@ -2,7 +2,7 @@
 
 **AI Solutions Engineer · GenAI · 9+ years of experience**
 
-Developer by background, I now turn business use cases into Generative AI solutions that run in production: LLM apps, RAG pipelines, fine-tuned models and agents, from scoping to MVP. I still write the code myself.
+Developer by background, I now turn business use cases into Generative AI solutions that run in production: LLM apps, RAG pipelines, fine-tuned models and agents, from scoping to MVP.
 
 <p>
   <a href="https://www.linkedin.com/in/jeanne-sauron/"><img src="https://skillicons.dev/icons?i=linkedin" height="22" alt="LinkedIn" align="center"/></a>&nbsp;<a href="https://www.linkedin.com/in/jeanne-sauron/">LinkedIn</a>
@@ -22,7 +22,7 @@ Developer by background, I now turn business use cases into Generative AI soluti
 | [**move_on**](https://github.com/Romain-6793/move_on) | Helps people find the best French town to move to: 4-step search wizard, composite ranking of ~36,000 towns, interactive map, PDF export and an LLM chatbot with tool calling. [Live ↗](https://www.moveonfrance.me) | Ruby on Rails · PostgreSQL · RubyLLM · OpenAI · Mapbox |
 | [**urban_assist**](https://github.com/Romain-6793/urban_assist) | Conversational assistant over French real-estate open data (DVF + DHUP): prices, rents and trends for any town, in natural language. | Ruby on Rails · LLM · Open data |
 | [**Aura-App**](https://github.com/jsauron/Aura-App) | iOS social app where friends give or take "aura" points with a reason: challenges, weekly leaderboard, activity feed, push notifications and a home-screen widget. | React Native · Expo · TypeScript · Vercel · Turso · WidgetKit |
-| [**CineMap**](https://github.com/jsauron/CineMap) | Interactive map of movies, with automatic import from TMDB. | Ruby on Rails · TMDB API |
+| [**CineMap**](https://github.com/jsauron/ai_portfolio#cinémap) | Interactive map of movies, with automatic import from TMDB. | Ruby on Rails · TMDB API |
 
 ## 🛠️ Tech Stack (what I actually use)
 
